@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1762372262990",
+    "email": "test@example.com",
+    "password": "password123",
+    "name": "Test User",
+    "createdAt": "2025-11-05T19:51:02.990Z",
+    "credits": 100,
+    "validationsUsed": 0,
+    "plan": "free"
+  },
+  {
+    "id": "1762373703821",
+    "email": "testuser@example.com",
+    "password": "password123",
+    "name": "Test User",
+    "createdAt": "2025-11-05T20:15:03.821Z",
+    "credits": 100,
+    "validationsUsed": 0,
+    "plan": "free"
+  }
+]

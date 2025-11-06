@@ -1,0 +1,362 @@
+[
+  {
+    "query": "Professional team collaboration imagery for about/company section",
+    "image_info": {
+      "url": "https://www.gbiimpact.com/hubfs/Screen%20Shot%202021-12-09%20at%205.20.37%20PM.png",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 478566,
+      "width": 1368,
+      "height": 898,
+      "total_pixels": 1228464,
+      "basic_score": 0.9417852726531023,
+      "file_name": "team_collaboration_5.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional team collaboration imagery for about/company section",
+    "image_info": {
+      "url": "https://s3.divcom.com/www.asaporg.com/images/virtual-team-meeting.jpg.large.1024x1024.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 129758,
+      "width": 1024,
+      "height": 683,
+      "total_pixels": 699392,
+      "basic_score": 0.9062946396133365,
+      "file_name": "team_collaboration_4.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional team collaboration imagery for about/company section",
+    "image_info": {
+      "url": "https://fireflies.ai/blog/content/images/size/w1200/2021/06/mamaa.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 57481,
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "basic_score": 0.8743777573541865,
+      "file_name": "team_collaboration_2.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business person headshots for customer testimonials section",
+    "image_info": {
+      "url": "https://capturely.com/wp-content/uploads/What-to-Expect-During-Your-Professional-Headshot-Session-1.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 33778,
+      "width": 1000,
+      "height": 667,
+      "total_pixels": 667000,
+      "basic_score": 0.8997418263306644,
+      "file_name": "testimonial_photos_9.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business person headshots for customer testimonials section",
+    "image_info": {
+      "url": "https://img.freepik.com/free-photo/front-view-business-woman-suit_23-2148603018.jpg?semt=ais_hybrid&w=740&q=80",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 60247,
+      "width": 740,
+      "height": 740,
+      "total_pixels": 547600,
+      "basic_score": 0.864112719275255,
+      "file_name": "testimonial_photos_6.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business person headshots for customer testimonials section",
+    "image_info": {
+      "url": "https://www.shutterstock.com/image-photo/portrait-happy-ambitious-indian-top-600nw-2526019719.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 39836,
+      "width": 400,
+      "height": 600,
+      "total_pixels": 240000,
+      "basic_score": 0.7681566924785249,
+      "file_name": "testimonial_photos_2.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A clean, professional email validation dashboard interface screenshot for hero section",
+    "image_info": {
+      "url": "https://www.pabbly.com/wp-content/uploads/2022/08/Email-Verification-Video-Cover-new.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 86834,
+      "width": 971,
+      "height": 583,
+      "total_pixels": 566093,
+      "basic_score": 0.8591082087756605,
+      "file_name": "hero_dashboard_1.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A clean, professional email validation dashboard interface screenshot for hero section",
+    "image_info": {
+      "url": "https://kickbox.com/assets/collections/resources/top-21/mailfloss-6911a1be1bae9e25e41d9d84c53f54d67c000a8da1cd5a9e681510264e6734021b3f324eb6a7bd175ddc188271c189f9e9758b3c0d6c855bd69c5125af8f3b6d.png",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 205101,
+      "width": 786,
+      "height": 485,
+      "total_pixels": 381210,
+      "basic_score": 0.8201052805711828,
+      "file_name": "hero_dashboard_8.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "A clean, professional email validation dashboard interface screenshot for hero section",
+    "image_info": {
+      "url": "https://kickbox.com/assets/collections/resources/top-21/zerobounce-36d24078ff8ee81c223862178f03f6214fd6e927476d81670b1928feaa188a502f5febc60757b77593f4e35fb5c7dca403efd6beb056107a97e5a6b194432e61.png",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 170591,
+      "width": 786,
+      "height": 485,
+      "total_pixels": 381210,
+      "basic_score": 0.8161886942050007,
+      "file_name": "hero_dashboard_6.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean email security and verification icons with checkmarks and shields",
+    "image_info": {
+      "url": "https://static.vecteezy.com/system/resources/previews/034/950/053/non_2x/line-icon-design-of-read-or-open-email-with-notif-of-verified-security-protection-shield-free-vector.jpg",
+      "img_format": "JPEG",
+      "mode": "L",
+      "file_size": 36655,
+      "width": 980,
+      "height": 980,
+      "total_pixels": 960400,
+      "basic_score": 0.9198680670755662,
+      "file_name": "security_icons_9.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean email security and verification icons with checkmarks and shields",
+    "image_info": {
+      "url": "https://static.vecteezy.com/system/resources/previews/069/316/982/non_2x/protection-and-verification-icon-an-illustration-of-a-shield-with-a-checkmark-inside-free-vector.jpg",
+      "img_format": "JPEG",
+      "mode": "L",
+      "file_size": 32437,
+      "width": 980,
+      "height": 980,
+      "total_pixels": 960400,
+      "basic_score": 0.9194275084535882,
+      "file_name": "security_icons_6.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean email security and verification icons with checkmarks and shields",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/glossy-red-blue-shield-displays-clear-blue-checkmark-representing-safety-trust-validation-successful-confirmation-395388663.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 41104,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.882575978335408,
+      "file_name": "security_icons_8.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Business success imagery showing email bounce rate improvements",
+    "image_info": {
+      "url": "https://gleantap.com/wp-content/uploads/2024/12/Open-rate-Maximizing-Your-Open-Rates-Through-Email-Marketing-Metrics-Key-Metrics-for-Email-Marketing-Success.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 35696,
+      "width": 1350,
+      "height": 759,
+      "total_pixels": 1024650,
+      "basic_score": 0.9369536501756248,
+      "file_name": "bounce_reduction_8.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Business success imagery showing email bounce rate improvements",
+    "image_info": {
+      "url": "https://www.brainpulse.com/wp-content/uploads/2022/05/Reducing-Email-Bounce-Rate.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 25321,
+      "width": 1280,
+      "height": 720,
+      "total_pixels": 921600,
+      "basic_score": 0.9222281601114409,
+      "file_name": "bounce_reduction_7.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Business success imagery showing email bounce rate improvements",
+    "image_info": {
+      "url": "https://images.klipfolio.com/website/public/4bb22f3e-6f91-4301-bd07-454f05e47461/Email%20Bounce%20Rate.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 31579,
+      "width": 1080,
+      "height": 1080,
+      "total_pixels": 1166400,
+      "basic_score": 0.9034890967741596,
+      "file_name": "bounce_reduction_2.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business charts and statistics for email marketing validation metrics",
+    "image_info": {
+      "url": "https://fluentcrm.com/wp-content/uploads/2024/03/image-48-1024x1024.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 329847,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9362314880571685,
+      "file_name": "email_metrics_7.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business charts and statistics for email marketing validation metrics",
+    "image_info": {
+      "url": "https://53.fs1.hubspotusercontent-na1.net/hub/53/hubfs/email%20marketing%20revenue.png?width=1000&name=email%20marketing%20revenue.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 35745,
+      "width": 1000,
+      "height": 743,
+      "total_pixels": 743000,
+      "basic_score": 0.8937339389480926,
+      "file_name": "email_metrics_2.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional business charts and statistics for email marketing validation metrics",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/659415b46df8ea43c3877776/65b7b3665a947a2c9f8e787c_email-marketing-revenue-2023.png",
+      "img_format": "PNG",
+      "mode": "RGB",
+      "file_size": 41096,
+      "width": 1400,
+      "height": 1042,
+      "total_pixels": 1458800,
+      "basic_score": 0.8695365362015175,
+      "file_name": "email_metrics_6.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional illustration showing email deliverability and marketing success",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/5f8dd331b45e61f0a3ac9861/6526ba6fcc7e9781d4b833b6_Email%20Deliverability_Blog_Main_1080x680.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 636052,
+      "width": 1080,
+      "height": 680,
+      "total_pixels": 734400,
+      "basic_score": 0.9350560714337101,
+      "file_name": "deliverability_visual_8.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional illustration showing email deliverability and marketing success",
+    "image_info": {
+      "url": "https://cdn.glockapps.com/wp-content/uploads/2025/03/imgpsh_fullsize_anim-1.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 142973,
+      "width": 1280,
+      "height": 720,
+      "total_pixels": 921600,
+      "basic_score": 0.9241001258087493,
+      "file_name": "deliverability_visual_3.png"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Professional illustration showing email deliverability and marketing success",
+    "image_info": {
+      "url": "https://static.vcita.com/wps-content/blog/2023/09/1200x630_Blog_Improve-email-deliverability.jpg.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 39892,
+      "width": 1200,
+      "height": 630,
+      "total_pixels": 756000,
+      "basic_score": 0.9102416838587256,
+      "file_name": "deliverability_visual_7.webp"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean data validation and verification graphics for features section",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/64fef88ee8b22d3d21b715a2/657c2bf79dfbe810a8ed7c7a_646f35755b97db8159a0eda9_Blog%2520Image%2520-%25201%2520(1).jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 268378,
+      "width": 1200,
+      "height": 740,
+      "total_pixels": 888000,
+      "basic_score": 0.9397984030090559,
+      "file_name": "validation_features_9.jpeg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean data validation and verification graphics for features section",
+    "image_info": {
+      "url": "https://gmpinsiders.com/wp-content/uploads/2025/04/method-validation-vs-verification-table.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 102738,
+      "width": 1024,
+      "height": 768,
+      "total_pixels": 786432,
+      "basic_score": 0.917332395815718,
+      "file_name": "validation_features_1.jpg"
+    },
+    "llm_score": null
+  },
+  {
+    "query": "Clean data validation and verification graphics for features section",
+    "image_info": {
+      "url": "https://gmpinsiders.com/wp-content/uploads/2025/04/method-validation-vs-verification-performance-characteristics.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 93268,
+      "width": 1024,
+      "height": 768,
+      "total_pixels": 786432,
+      "basic_score": 0.9163586876022976,
+      "file_name": "validation_features_7.jpg"
+    },
+    "llm_score": null
+  }
+]

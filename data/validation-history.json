@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1762373934551",
+    "userId": "test-user",
+    "email": "test@example.com",
+    "status": "catch-all",
+    "sub_status": "mailbox_not_found",
+    "account": "test",
+    "domain": "example.com",
+    "did_you_mean": null,
+    "free_email": false,
+    "mx_found": true,
+    "smtp_provider": "example",
+    "processed_at": "2025-11-05T20:18:54.551Z"
+  },
+  {
+    "id": "1762374101487",
+    "userId": "demo",
+    "email": "test@gmail.com",
+    "status": "do_not_mail",
+    "sub_status": "mailbox_not_found",
+    "account": "test",
+    "domain": "gmail.com",
+    "did_you_mean": null,
+    "free_email": true,
+    "mx_found": true,
+    "smtp_provider": "gmail",
+    "processed_at": "2025-11-05T20:21:41.485Z"
+  }
+]

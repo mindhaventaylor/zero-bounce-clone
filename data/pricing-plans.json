@@ -1,0 +1,47 @@
+[
+  {
+    "id": "starter",
+    "name": "Starter",
+    "price": 16,
+    "credits": 2000,
+    "pricePerCredit": 0.008,
+    "features": [
+      "Email validation",
+      "99% accuracy guarantee",
+      "Real-time API access",
+      "24/7 support",
+      "Basic reporting"
+    ]
+  },
+  {
+    "id": "professional",
+    "name": "Professional",
+    "price": 80,
+    "credits": 10000,
+    "pricePerCredit": 0.008,
+    "features": [
+      "Everything in Starter",
+      "Priority API access",
+      "Advanced reporting",
+      "Email scoring",
+      "Activity data",
+      "Bulk validation"
+    ],
+    "popular": true
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "price": "Custom",
+    "credits": "Unlimited",
+    "pricePerCredit": "Custom",
+    "features": [
+      "Everything in Professional",
+      "Dedicated account manager",
+      "Custom integration support",
+      "SLA guarantees",
+      "Advanced security features",
+      "Custom data retention"
+    ]
+  }
+]
